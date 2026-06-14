@@ -1,0 +1,9 @@
+table{
+    padding: 2px;
+}
+table tr:nth-child(even){
+    background-color: red;
+}
+table tr:nth-child(odd){
+    background-color: orange;
+}
